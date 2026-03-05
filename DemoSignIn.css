@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f4f9;
+  gap: 10px;
+}
+.container {
+  width: 300px;
+  background-color: #ffffff;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  gap: 20px;
+}
+header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+h1 {
+  font-size: 26px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+label {
+  font-size: 14px;
+  color: black;
+  padding: 10px 0px;
+}
+label:focus {
+  color: #1a73e8;
+}
+
+
+
+
+/* button */
+input[type="submit"] {
+    margin-top: 15px;
+    padding: 10px;
+  background: #1a73e8;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #1669c1;
+}
+
+/* footer */
+footer {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+input[type="text"],
+input[type="password"] {
+  border: none;
+  border-bottom: 2px solid black;
+  outline: none;
+  font-size: 14px;
+  width: 260px;
+
+  transition: border 0.2s ease;
+}
+
+.group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.group label {
+    color: #555;
+    margin-bottom: 5px;
+    transition: 0.2s;
+}
+.group input:focus {
+  border-bottom: 2px solid #1a73e8;
+}
+
+.group:focus-within label {
+  color: #1a73e8;
+}
+

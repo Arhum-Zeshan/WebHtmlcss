@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Oswald", sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.ar {
+  min-width: 50%;
+  background: white;
+  margin: 50px;
+  border: black solid 3px;
+  border-radius: 8px;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+h1 {
+    font-size: 30px;
+    text-decoration: wavy underline gray;
+  margin: 20px;
+}
+.ar:hover h1 {
+  text-decoration: underline;
+}
+.ar:hover {
+  background: #484848;
+  color: white;
+  box-shadow: 2px 2px 10px black;
+  border: 3px solid transparent;
+  
+}

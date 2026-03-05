@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family:Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.logo span {
+  margin-top: 5px;
+  font-size: 28px;
+  color: black;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  
+}
+
+.menu a {
+  text-decoration: none;
+  color: #1a1a1a;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+

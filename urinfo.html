@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Your Info</title>
+  </head>
+  <body>
+    <h1>Enter Your Information</h1>
+    <form action="home.html">
+      <label for="phonno">*Enter Phone Number :</label><br />
+      <select name="phoneno" id="phoneno">
+        <option value="pakistan">Pakistan (+92)</option>
+        <option value="india">India(+91)</option>
+        <option value="uae">UAE(+971)</option>
+      </select>
+      <input type="number" placeholder="PhoneNumber" required /><br />
+      <h2>In which class you read:-</h2>
+      <input type="radio" name="class" value="nineth" checked />
+      <label for="9th">9th Class</label><br />
+      <input type="radio" name="class" value="tenth"/>
+      <label for="10th">10th Class</label><br />
+      <input type="radio" name="class"  value="eleventh"/>
+      <label for="1st">1st Year</label><br />
+      <input type="radio" name="class" value="12th"/>
+      <label for="2nd">2nd Year</label><br />
+      <h3>Select Ur Subjects</h3>
+      <input type="checkbox" name="subjects" value="english" />
+      <label for="english">English</label>
+      <input type="checkbox" name="subjects" value="maths"/>
+      <label for="maths">Maths</label><br />
+      <input type="checkbox" name="subjects" value="computer"/>
+      <label for="computer">Computer</label>
+      <input type="checkbox" name="subjects" value="biology"/>
+      <label for="bilogy">Biology</label><br />
+      <input type="submit" name="next" />
+    </form>
+  </body>
+</html>
